@@ -71,7 +71,8 @@ module "fortigate_scaleset" {
   source                        = "../../modules/fortigate/scaleset"
   location                      = try(var.location, "centralus")
   zones                         = each.value.zones
-  azure_subscription_id         = var.azure_subscription_id
+  #azure_subscription_id         = var.azure_subscription_id
+  azure_subscription_id         = var.az_sub1_id     
   resource_group_name           = local.resource_group_name
   storage_account_name          = try(each.value.storage_account_name, null)
   storage_account_creation_flag = try(each.value.storage_account_creation_flag, true)

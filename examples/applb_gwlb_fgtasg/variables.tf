@@ -1,7 +1,28 @@
-variable "azure_subscription_id" {
-  description = "The subscription ID associated with your Azure account. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id)."
+variable "az_clientid" {
+  description = "The Client ID of the Service Principal used for authentication. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/active-directory/develop/app-objects-and-service-principals)."
   type        = string
+  
 }
+variable "az_clientsecret" {
+  description = "The Client Secret of the Service Principal used for authentication. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/active-directory/develop/app-objects-and-service-principals)."
+  type        = string
+  
+}
+variable "az_tenantid" {
+  description = "The Tenant ID associated with your Azure account. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/active-directory/develop/app-objects-and-service-principals)."
+  type        = string
+  
+}
+variable "az_sub1_id" {
+  description = "The Subscription ID of the Azure subscription you want to deploy to. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id)."
+  type        = string
+  
+}
+
+# variable "azure_subscription_id" {
+#   description = "The subscription ID associated with your Azure account. For more information, please visit [this Microsoft documentation](https://learn.microsoft.com/en-us/azure/azure-portal/get-subscription-tenant-id)."
+#   type        = string
+# }
 
 variable "resource_group_creation_flag" {
   description = "Set to true to create a new resource group; set to false to use the existing resource group."

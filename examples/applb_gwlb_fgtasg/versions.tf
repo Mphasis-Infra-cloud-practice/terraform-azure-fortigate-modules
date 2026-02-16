@@ -20,6 +20,9 @@ provider "azurerm" {
       prevent_deletion_if_contains_resources = false
     }
   }
-
-  subscription_id = var.azure_subscription_id
+  client_id       = var.az_clientid
+  client_secret   = var.az_clientsecret
+  tenant_id       = var.az_tenantid
+  subscription_id = var.az_sub1_id
+  #subscription_id = var.azure_subscription_id
 }
